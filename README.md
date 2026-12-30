@@ -7,11 +7,13 @@ A collection of Claude Code skills for creative workflows.
 | Skill | Description |
 |-------|-------------|
 | [davinci-resolve](skills/davinci-resolve) | Write Python scripts to automate DaVinci Resolve — timelines, rendering, color grading, media management |
+| [ell](skills/ell) | Explain Like Lain: shape-by-shape ML explanations and blog posts in the style of not-lain's Hugging Face posts |
 
 ## Installation
 
 ```bash
 npx skills add https://github.com/not-lain/skills --skill davinci-resolve
+npx skills add https://github.com/not-lain/skills --skill ell
 ```
 
 ## Requirements
